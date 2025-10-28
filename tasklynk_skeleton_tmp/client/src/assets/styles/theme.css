@@ -1,0 +1,6 @@
+/* Navy + orange palette */
+:root{
+  --navy: #0b2239;
+  --orange: #ff7a00;
+}
+body{ font-family: Arial, sans-serif; }

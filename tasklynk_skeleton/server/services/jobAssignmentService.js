@@ -1,0 +1,1 @@
+exports.assign = ()=> Promise.resolve();

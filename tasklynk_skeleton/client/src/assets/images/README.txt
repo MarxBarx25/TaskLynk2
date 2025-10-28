@@ -1,0 +1,1 @@
+Place images (logo, avatars, etc.) here.
